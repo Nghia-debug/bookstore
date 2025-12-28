@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chi tiết</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<img id="mainImg" src="images/product1.jpg" width="300">
+
+<div>
+  <img src="images/product1.jpg" width="60" onclick="changeImg(this)">
+</div>
+
+<script>
+function changeImg(img) {
+  document.getElementById("mainImg").src = img.src;
+}
+</script>
+
+</body>
+</html>
